@@ -104,6 +104,81 @@
       "processing": "Same physically scaled, non-overlapping Mac History and iPhone timer composition as the current website, using refreshed native captures and sourced hardware. Proportional downsample; lossless WebP encoding."
     }
   ],
+  "largeVariants": {
+    "processing": "From the originals above using sharp 0.34.5, resize(width) then webp({ lossless: true, effort: 6 }). Alpha and all visible RGB pixels match the resize.",
+    "assets": [
+      {
+        "asset": "hero-devices-800.webp",
+        "source": "hero-devices.webp",
+        "size": [
+          800,
+          427
+        ],
+        "bytes": 99548,
+        "sha256": "b382552a1d5b30144fef8bc50e0eff1eca569f71c83539d45cc3a780bc77883e"
+      },
+      {
+        "asset": "hero-devices-1600.webp",
+        "source": "hero-devices.webp",
+        "size": [
+          1600,
+          853
+        ],
+        "bytes": 412308,
+        "sha256": "cba15eb16f04b5a98521dbdf8e2991308b95b98c9c60abb07ad1706c004f231d"
+      },
+      {
+        "asset": "mac-history-760.webp",
+        "source": "mac-history.webp",
+        "size": [
+          760,
+          500
+        ],
+        "bytes": 116724,
+        "sha256": "61699ea757f792998f38af5501c11149271ceb6a88c5c0085e54bf1b40717039"
+      },
+      {
+        "asset": "mac-history-1480.webp",
+        "source": "mac-history.webp",
+        "size": [
+          1480,
+          974
+        ],
+        "bytes": 483044,
+        "sha256": "b95e01d5374e8b045c38abbe2ec917e1aa90f1bc0c052314e6b3cb6942ed0d54"
+      },
+      {
+        "asset": "ipad-timer-800.webp",
+        "source": "ipad-timer.webp",
+        "size": [
+          800,
+          613
+        ],
+        "bytes": 132424,
+        "sha256": "e09fe0656be6719bdceb1e0ed3367f5c827c19da2eecee34814fd6741d94a0cd"
+      },
+      {
+        "asset": "ipad-timer-1440.webp",
+        "source": "ipad-timer.webp",
+        "size": [
+          1440,
+          1104
+        ],
+        "bytes": 506778,
+        "sha256": "9ab9e32582126f32b71c25c8e6ffb500ea291910ac6e27223ef08d7e78deb2b5"
+      },
+      {
+        "asset": "vision-timer-850.webp",
+        "source": "vision-timer.webp",
+        "size": [
+          850,
+          478
+        ],
+        "bytes": 186528,
+        "sha256": "db6c9990a5304102e0aa4f21aaedce9103caf7b1366e1abafc0aa557f9b8ba1d"
+      }
+    ]
+  },
   "totalBytes": 6623816,
   "previousTotalBytes": 10211606,
   "losslessPixelRoundTripVerified": true,
