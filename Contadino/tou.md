@@ -3,10 +3,10 @@ layout: document
 app_name: Contadino
 app_url: /Contadino/
 title: Terms of Use for Contadino
-description: "Last Updated: November 26, 2023"
+description: "Last Updated: December 25, 2026"
 ---
 
-Welcome to Contadino! These terms and conditions outline the rules and regulations for the use of the Contadino app, available on macOS, iOS, iPhoneOS, and watchOS through Apple's App Store.
+Welcome to Contadino! These terms and conditions outline the rules and regulations for the use of the Contadino app, available on macOS, iOS, iPadOS, watchOS, and visionOS through Apple's App Store.
 
 ## **Acceptance of Terms**
 

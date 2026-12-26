@@ -12,7 +12,6 @@ product:
   media_phone: true
   image: /assets/images/contadino/iphone-timer.webp
   image_srcset: /assets/images/contadino/iphone-timer.webp 978w
-  image_alt: Contadino’s focus timer on iPhone
   image_width: 978
   image_height: 2000
 resources:
