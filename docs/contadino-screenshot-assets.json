@@ -106,5 +106,70 @@
   ],
   "totalBytes": 6623816,
   "previousTotalBytes": 10211606,
-  "losslessPixelRoundTripVerified": true
+  "losslessPixelRoundTripVerified": true,
+  "phoneVariants": {
+    "processing": "From the 978px originals above using sharp 0.34.5, resize(width) then webp({ lossless: true, effort: 6 }). Alpha and all visible RGB pixels match the resize.",
+    "assets": [
+      {
+        "asset": "iphone-timer-568.webp",
+        "source": "iphone-timer.webp",
+        "size": [
+          568,
+          1162
+        ],
+        "bytes": 280494,
+        "sha256": "0d1d8e7c506bdee59d9fad54b42e3e4e3596d70bf71270cc87f7e4b247340b3b"
+      },
+      {
+        "asset": "iphone-timer-696.webp",
+        "source": "iphone-timer.webp",
+        "size": [
+          696,
+          1423
+        ],
+        "bytes": 441738,
+        "sha256": "4c137f7ea7c88b69be5faea99c13ff83fc3a8919ed10b6a33d7a52d1f64c9fcb"
+      },
+      {
+        "asset": "iphone-history-540.webp",
+        "source": "iphone-history.webp",
+        "size": [
+          540,
+          1104
+        ],
+        "bytes": 211820,
+        "sha256": "9f9ca36a025189f2a26bc42e546311df3584aed2432d023c5659c5d866cee69f"
+      },
+      {
+        "asset": "iphone-history-810.webp",
+        "source": "iphone-history.webp",
+        "size": [
+          810,
+          1656
+        ],
+        "bytes": 481660,
+        "sha256": "e9e7a35a3ececaca784283d798cae22ce961489c2bac2095b7522f755afac128"
+      },
+      {
+        "asset": "iphone-calm-568.webp",
+        "source": "iphone-calm.webp",
+        "size": [
+          568,
+          1162
+        ],
+        "bytes": 322780,
+        "sha256": "9a5b24e91c557ee733600814f6d4ab1d7fa7d43f9fe9915c53b4b3cf477bc903"
+      },
+      {
+        "asset": "iphone-midnight-568.webp",
+        "source": "iphone-midnight.webp",
+        "size": [
+          568,
+          1162
+        ],
+        "bytes": 286666,
+        "sha256": "20ead4effe6a657ecd6dc0d05de23e12d6168b5cf9cde860e384f0a534450906"
+      }
+    ]
+  }
 }

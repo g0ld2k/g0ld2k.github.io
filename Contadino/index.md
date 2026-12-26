@@ -11,7 +11,8 @@ product:
   app_store_url: https://apps.apple.com/us/app/contadino/id1672167389
   media_phone: true
   image: /assets/images/contadino/iphone-timer.webp
-  image_srcset: /assets/images/contadino/iphone-timer.webp 978w
+  image_srcset: "/assets/images/contadino/iphone-timer-568.webp 568w, /assets/images/contadino/iphone-timer-696.webp 696w, /assets/images/contadino/iphone-timer.webp 978w"
+  sizes: "(max-width: 600px) 230px, 284px"
   image_alt: Contadino’s focus timer on iPhone
   image_width: 978
   image_height: 2000
