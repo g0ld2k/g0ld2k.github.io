@@ -12,7 +12,7 @@
     </div>
     <figure class="product-media{% if product.media_phone %} product-media-phone{% endif %}">
       <picture>
-        <source srcset="{{ product.image_srcset }}" sizes="(max-width: 900px) 90vw, 55vw">
+        <source srcset="{{ product.image_srcset }}" sizes="{{ product.hero_sizes | default: '(max-width: 900px) 90vw, 55vw' }}">
         <img src="{{ product.image | relative_url }}" alt="{{ product.image_alt | escape }}" width="{{ product.image_width }}" height="{{ product.image_height }}" decoding="async" fetchpriority="high">
       </picture>
     </figure>

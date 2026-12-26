@@ -19,6 +19,9 @@ product:
   image_width: 900
   image_height: 872
   media_phone: true
+  # Match the phone hero on the single-column shelf so both can reuse one download.
+  sizes: "(max-width: 760px) min(100vw - 48px, 440px), 33vw"
+  hero_sizes: "(max-width: 900px) min(100vw - 48px, 440px), calc((94vw - 48px) * 0.575)"
   intro_lead: Welcome to Distance Track.
   intro_body: Create a goal, choose the workouts that count toward it, and watch your progress build into a simple visual milestone.
   feature_heading: Progress you can glance at.
