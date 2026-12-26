@@ -161,6 +161,16 @@
         "sha256": "9a5b24e91c557ee733600814f6d4ab1d7fa7d43f9fe9915c53b4b3cf477bc903"
       },
       {
+        "asset": "iphone-calm-696.webp",
+        "source": "iphone-calm.webp",
+        "size": [
+          696,
+          1423
+        ],
+        "bytes": 495194,
+        "sha256": "60df879fdebd168b7d227af84852e167edc1cfac9167da78b367de17357bbc17"
+      },
+      {
         "asset": "iphone-midnight-568.webp",
         "source": "iphone-midnight.webp",
         "size": [
@@ -169,6 +179,16 @@
         ],
         "bytes": 286666,
         "sha256": "20ead4effe6a657ecd6dc0d05de23e12d6168b5cf9cde860e384f0a534450906"
+      },
+      {
+        "asset": "iphone-midnight-696.webp",
+        "source": "iphone-midnight.webp",
+        "size": [
+          696,
+          1423
+        ],
+        "bytes": 449992,
+        "sha256": "14438190a641b3e7b06327aaab55047146d6034dd914df797231383c54129d9f"
       }
     ]
   }
