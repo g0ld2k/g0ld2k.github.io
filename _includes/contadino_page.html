@@ -12,7 +12,7 @@
     </div>
     <div class="contadino-pair" aria-label="Contadino on your Apple devices">
       <picture>
-        <source media="(max-width: 600px)" srcset="{{ '/assets/images/contadino/iphone-timer.webp' | relative_url }}" width="978" height="2000">
+        <source media="(max-width: 600px)" srcset="{{ product.image_srcset }}" sizes="230px" width="978" height="2000">
         <img width="2200" height="1173" src="{{ '/assets/images/contadino/hero-devices.webp' | relative_url }}" alt="Contadino’s focus timer." decoding="async" fetchpriority="high">
       </picture>
     </div>
@@ -29,7 +29,7 @@
       </div>
       <figure>
         <div class="contadino-history-device"><picture>
-          <source media="(max-width: 600px)" srcset="{{ '/assets/images/contadino/iphone-history.webp' | relative_url }}" width="978" height="2000">
+          <source media="(max-width: 600px)" srcset="/assets/images/contadino/iphone-history-540.webp 540w, /assets/images/contadino/iphone-history-810.webp 810w, /assets/images/contadino/iphone-history.webp 978w" sizes="270px" width="978" height="2000">
           <img width="2000" height="1316" src="{{ '/assets/images/contadino/mac-history.webp' | relative_url }}" alt="History shows 1 hour 43 minutes of focus, a weekly chart, and individual sessions." loading="lazy" decoding="async">
         </picture></div>
         <figcaption>Your day’s focus time, with the sessions that made it.</figcaption>
@@ -41,9 +41,9 @@
         <p>A quiet blue, a little warmth, or something in between. Choose a theme you enjoy spending time with.</p>
       </div>
       <div class="contadino-theme-gallery">
-        <figure><img width="978" height="2000" src="{{ '/assets/images/contadino/iphone-calm.webp' | relative_url }}" alt="Contadino’s timer in the pale blue and green Calm Zen theme." loading="lazy" decoding="async"><figcaption>Calm Zen</figcaption></figure>
-        <figure><img width="978" height="2000" src="{{ '/assets/images/contadino/iphone-midnight.webp' | relative_url }}" alt="Contadino’s timer in the lavender Midnight Owl theme." loading="lazy" decoding="async"><figcaption>Midnight Owl</figcaption></figure>
-        <figure><img width="978" height="2000" src="{{ '/assets/images/contadino/iphone-timer.webp' | relative_url }}" alt="Contadino’s timer in the orange and yellow Sunrise Energy theme." loading="lazy" decoding="async"><figcaption>Sunrise Energy</figcaption></figure>
+        <figure><img width="978" height="2000" src="{{ '/assets/images/contadino/iphone-calm.webp' | relative_url }}" srcset="/assets/images/contadino/iphone-calm-568.webp 568w, /assets/images/contadino/iphone-calm-696.webp 696w, /assets/images/contadino/iphone-calm.webp 978w" sizes="{{ product.sizes }}" alt="Contadino’s timer in the pale blue and green Calm Zen theme." loading="lazy" decoding="async"><figcaption>Calm Zen</figcaption></figure>
+        <figure><img width="978" height="2000" src="{{ '/assets/images/contadino/iphone-midnight.webp' | relative_url }}" srcset="/assets/images/contadino/iphone-midnight-568.webp 568w, /assets/images/contadino/iphone-midnight-696.webp 696w, /assets/images/contadino/iphone-midnight.webp 978w" sizes="{{ product.sizes }}" alt="Contadino’s timer in the lavender Midnight Owl theme." loading="lazy" decoding="async"><figcaption>Midnight Owl</figcaption></figure>
+        <figure><img width="978" height="2000" src="{{ '/assets/images/contadino/iphone-timer.webp' | relative_url }}" srcset="{{ product.image_srcset }}" sizes="{{ product.sizes }}" alt="Contadino’s timer in the orange and yellow Sunrise Energy theme." loading="lazy" decoding="async"><figcaption>Sunrise Energy</figcaption></figure>
       </div>
     </section>
     <section class="contadino-devices" aria-labelledby="devices-title">
