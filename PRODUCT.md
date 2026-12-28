@@ -49,7 +49,7 @@ Preserve the g0ld2k.com identity, existing app names, and solo-developer identit
 - `assets/images/`: app screenshots, device compositions, and identity assets.
 - App-specific privacy pages, `Contadino/tou.md`, and `Zoneroo/support.md`: existing policy and support material.
 
-Known content issue: `DistanceTrack/privacy.md` currently names Contadino and uses Contadino's contact address. Its app-specific accuracy remains unresolved; do not treat that text as verified Distance Track policy content.
+The third-party collection and storage claims in `DistanceTrack/privacy.md` still need verification against the released app.
 
 No testimonials, customer counts, performance benchmarks, or awards were established during initialization.
 
