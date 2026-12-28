@@ -3,7 +3,7 @@ layout: document
 app_name: Distance Track
 app_url: /DistanceTrack/
 title: Privacy Policy for Distance Track
-description: "Last Updated: November 18, 2023"
+description: "Last Updated: December 25, 2026"
 ---
 
 At Distance Track, we are committed to protecting the privacy and security of our users. This Privacy Policy outlines our practices concerning the collection, use, and disclosure of your information when you use our app.
@@ -24,7 +24,7 @@ For a better experience while using our service, Distance Track may require you 
 
 - **No Tracking:** Distance Track does not track your activity within the app. We believe in providing a private and secure environment where your app usage and habits are not monitored.
 
-- **No Analytics:** We do not collect or analyze data regarding your behavior in the app. Your usage patterns, focus session lengths, and interruption frequencies remain private to you.
+- **No Analytics:** We do not collect or analyze data regarding your behavior in the app.
 
 ## **Changes to This Privacy Policy**
 
