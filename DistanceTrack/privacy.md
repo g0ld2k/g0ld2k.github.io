@@ -3,53 +3,39 @@ layout: document
 app_name: Distance Track
 app_url: /DistanceTrack/
 title: Privacy Policy for Distance Track
-description: "Last Updated: December 28, 2026"
+description: "Last Updated: December 31, 2026"
 ---
 
-You can create distance goals without connecting Apple Health. If you connect it, Distance Track reads workouts to show your progress. You can change Health access and iCloud Sync separately.
+You can set goals without connecting Apple Health or using iCloud. Distance Track has no ads, doesn’t track you across apps and doesn’t sell your workout data.
 
 ## Apple Health
 
-Distance Track reads workout identifiers, activities, start and end times, durations and distances. It matches workouts to the dates and activities you choose for each goal. It uses this information to calculate progress and milestones, show workout history, and update daily totals and streaks in Today and widgets. New workouts can trigger background updates.
+With your permission, Distance Track reads workout types, dates, times, durations and distances to show your progress, milestones and streaks. It doesn’t change your Health data or read your GPS routes.
 
-Distance Track processes individual workouts in memory. It does not write to Apple Health, request Activity ring summaries or read GPS tracks from your workouts.
+You can turn off access for Distance Track in the **Health app**. Your totals may then be incomplete or show zero. Turning off access doesn’t delete saved goals or widget data.
 
-On supported devices, you can skip access during setup and connect later in **Settings → Apple Health** in Distance Track. To change or revoke access, open the Health app and review the permissions for Distance Track. With limited or no access, totals may be incomplete or fall to zero after a refresh. Revoking access does not erase saved goals or clear widget caches. Manage your original workouts separately in Health.
+## iCloud and widgets
 
-## What stays on your device
+**iCloud Sync** is on by default. Distance Track uses your private iCloud account to sync goals, distance totals and achievements across devices. Goals can include the exact locations of destinations you choose.
 
-The app and its widgets share a local store of goals and progress. A widget can show your goal title and progress wherever you place it. It keeps a local copy of today’s and yesterday’s distances, your streak, the goal identifier, date range, distance unit, activity filters and refresh time. If a refresh fails, the widget may display earlier values.
+You can turn off sync in **Distance Track → Settings**. The change takes effect the next time you open the app. Existing copies stay on your devices and in iCloud.
 
-## What syncs through iCloud
+Widgets can show your goal name and progress. They save recent distances and streaks on your device. Distance Track doesn’t sync these widget summaries or individual workouts through iCloud.
 
-When you’re signed in to iCloud, Distance Track can use your private iCloud database to show progress across devices, including devices without Apple Health. Sync is on by default for new installations. You can turn it off in **Distance Track → Settings → iCloud Sync**.
+## Deleting your data
 
-With sync on, these details can sync across your devices:
+Distance Track keeps goals until you delete them. To delete a goal across devices, leave sync on while you delete it and let your devices sync. Delete any separate copies on devices with sync off. Your workouts stay in Apple Health.
 
-- Goal names and identifiers, dates, targets, units, activity choices and selected journeys.
-- Destination names and coordinates, milestone names and identifiers, and the distance needed to reach each milestone.
-- Distance accumulated toward each goal, which milestones the app has marked as celebrated and whether it has shown the completion screen.
+Saved widget data can remain after you delete a goal. Deleting the app removes its local data but leaves iCloud copies.
 
-These details can reveal where you plan to go and how active you have been. A goal total can equal the distance of a single workout. Distance Track excludes individual workout records, Health identifiers, Today summaries and widget caches from this sync.
+## Other information you share
 
-A change to the sync setting takes effect when the app next launches. A running widget may keep its previous setting until it restarts. Turning sync off leaves existing copies on your devices and in iCloud. Other devices may continue syncing. Local changes may sync if you turn it back on.
+- **Walk To** uses your location with permission. Apple Maps may receive place searches and coordinates.
+- **Purchases** go through Apple. Distance Track checks whether you’ve unlocked Distance Track+.
+- **Progress cards** go only to people or services you choose. Preview your goal name and progress before sharing.
 
-## Keeping and deleting data
+See [Apple’s privacy policy](https://www.apple.com/legal/privacy/) for details about its services.
 
-Distance Track keeps goals and saved progress until you delete them. To remove a synced goal, delete it in the app with sync on and allow your other devices to sync. Check devices with sync off for separate copies. Deleting a goal does not delete workouts from Health.
+## Contact us
 
-Removing a widget stops it from displaying data. Refreshes can replace cached values, but the cache has no automatic deletion deadline and entries may remain after you delete a goal. To remove remaining local app data, delete the app from the device instead of offloading it. Deleting the app alone leaves iCloud copies. Apple manages widget snapshots and device backups separately. Review iCloud storage and backups in your device settings.
-
-## Places, purchases and sharing
-
-- **Walk To** can use your current location with permission. Place searches and address lookups may send search terms or coordinates to Apple Maps. You can change location access in device settings.
-- **Purchases** are processed by Apple. Distance Track checks your purchase status to unlock Distance Track+.
-- **Sharing** sends a progress card only when you choose to share it. Check the preview for your goal title, distance, target and progress. The recipient or service you select controls its copy.
-
-Apple provides Health, iCloud, Maps, widgets and purchase services under [Apple’s privacy policy](https://www.apple.com/legal/privacy/). External sites have their own privacy practices. Distance Track does not include advertising or third-party analytics SDKs or sell workout information.
-
-## Support and policy changes
-
-If you email support, your email address, message and any details you include reach support and the email providers involved. The app prepares a draft with your device model, operating system, app version and build to help troubleshoot problems. You can remove those details before sending. Please leave out Health records.
-
-For privacy questions or to request deletion of support correspondence, email [distance.track@g0ld2k.com](mailto:distance.track@g0ld2k.com). We’ll post policy changes on this page and update the date above.
+For privacy questions or to request deletion of support emails, contact [distance.track@g0ld2k.com](mailto:distance.track@g0ld2k.com). We receive your email address and anything you send. You can remove device and app details from the draft before sending.
