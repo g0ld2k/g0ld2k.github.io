@@ -3,33 +3,39 @@ layout: document
 app_name: Distance Track
 app_url: /DistanceTrack/
 title: Privacy Policy for Distance Track
-description: "Last Updated: December 25, 2026"
+description: "Last Updated: December 31, 2026"
 ---
 
-At Distance Track, we are committed to protecting the privacy and security of our users. This Privacy Policy outlines our practices concerning the collection, use, and disclosure of your information when you use our app.
+You can set goals without connecting Apple Health or using iCloud. Distance Track has no ads, doesn’t track you across apps and doesn’t sell your workout data.
 
-## **Information Collection and Use**
+## Apple Health
 
-For a better experience while using our service, Distance Track may require you to provide us with certain personally identifiable information. The information that we request will be retained on your device and is not collected by us in any way.
+With your permission, Distance Track reads workout types, dates, times, durations and distances to show your progress, milestones and streaks. It doesn’t change your Health data or read your GPS routes.
 
-**The app does use third-party services that may collect information used to identify you.**
+You can turn off access for Distance Track in the **Health app**. Your totals may then be incomplete or show zero. Turning off access doesn’t delete saved goals or widget data.
 
-## **Data Storage**
+## iCloud and widgets
 
-- **iCloud:** Distance Track utilizes iCloud to synchronize data across your devices. This ensures a seamless experience, allowing you to access your information on any device signed into your iCloud account. Data stored in iCloud is secured under your Apple ID and governed by Apple's Privacy Policy.
+**iCloud Sync** is on by default. Distance Track uses your private iCloud account to sync goals, distance totals and achievements across devices. Goals can include the exact locations of destinations you choose.
 
-- **On-Device Storage:** Data generated in Distance Track is stored locally on your device. This means your data stays in your hands, without any risk of it being accessed by us or third parties.
+You can turn off sync in **Distance Track → Settings**. The change takes effect the next time you open the app. Existing copies stay on your devices and in iCloud.
 
-## **Analytics and Tracking**
+Widgets can show your goal name and progress. They save recent distances and streaks on your device. Distance Track doesn’t sync these widget summaries or individual workouts through iCloud.
 
-- **No Tracking:** Distance Track does not track your activity within the app. We believe in providing a private and secure environment where your app usage and habits are not monitored.
+## Deleting your data
 
-- **No Analytics:** We do not collect or analyze data regarding your behavior in the app.
+Distance Track keeps goals until you delete them. To delete a goal across devices, leave sync on while you delete it and let your devices sync. Delete any separate copies on devices with sync off. Your workouts stay in Apple Health.
 
-## **Changes to This Privacy Policy**
+Saved widget data can remain after you delete a goal. Deleting the app removes its local data but leaves iCloud copies.
 
-We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted on this page.
+## Other information you share
 
-## **Contact Us**
+- **Walk To** uses your location with permission. Apple Maps may receive place searches and coordinates.
+- **Purchases** go through Apple. Distance Track checks whether you’ve unlocked Distance Track+.
+- **Progress cards** go only to people or services you choose. Preview your goal name and progress before sharing.
 
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at [distance.track@g0ld2k.com](mailto:distance.track@g0ld2k.com).
+See [Apple’s privacy policy](https://www.apple.com/legal/privacy/) for details about its services.
+
+## Contact us
+
+For privacy questions or to request deletion of support emails, contact [distance.track@g0ld2k.com](mailto:distance.track@g0ld2k.com). We receive your email address and anything you send. You can remove device and app details from the draft before sending.
